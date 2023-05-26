@@ -1,1 +1,7 @@
 Documentation of Public features (as intended) of The Nextdoor Nature Hub.
+
+## Search
+- I can search for a guide using free text search (including action guides hosted elsewhere)
+- Search results are based on the language I have selected
+- If I change language, the search is re-run
+- Search results are ordered based on how close of a match they are
