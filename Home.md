@@ -1,1 +1,6 @@
-[Welcome to the teamwilder wiki!](https://github.com/geeksforsocialchange/teamwilder/wiki/Feature-list-for-User-Acceptance-Testing)
+## Feature lists for User Acceptance Testing
+
+- [Development features](https://github.com/geeksforsocialchange/teamwilder/wiki/)
+- [CMS features](https://github.com/geeksforsocialchange/teamwilder/wiki/)
+- [Public features](https://github.com/geeksforsocialchange/teamwilder/wiki/)
+
