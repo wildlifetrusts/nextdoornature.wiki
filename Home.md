@@ -1,6 +1,6 @@
 ## Feature lists for User Acceptance Testing
 
-- [Development features]()
+- [Development features](https://github.com/geeksforsocialchange/teamwilder/wiki/Development-features)
 - [CMS features](https://github.com/geeksforsocialchange/teamwilder/wiki/Content-Management-Features)
-- [Public features]()
+- [Public features](https://github.com/geeksforsocialchange/teamwilder/wiki/Public-features)
 
