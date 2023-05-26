@@ -1,4 +1,6 @@
 Documentation of Content Management features (as intended) of The Nextdoor Nature Hub.
 
-* Guide, Story and Page content is provided in the form of markdown files
-* Guide, Story and Page content can be edited by anyone with write access to the codebase, using the DeCap CMS at https://team-wilder-content.netlify.app/admin/
+* Guide, Story, About and Privacy Page content is provided in the form of markdown files
+* Anyone with write access to this codebase can:
+  * edit and add content using DeCap CMS at https://team-wilder-content.netlify.app/admin/
+  * can provide Welsh translations
