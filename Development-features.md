@@ -6,3 +6,6 @@ Documentation of **Development** features (as intended) of The Nextdoor Nature H
   * use tooling for formatting, linting & testing
   * build a release bundle with css, js and static assets
 * There are automated tests (currently they do not run on release)
+* When a Pull Request is generated, the site is deployed to a preview url
+* When a Pull Request is merged to `main`, the site is deployed to [current production url](https://team-wilder-proto.pages.dev/)
+
