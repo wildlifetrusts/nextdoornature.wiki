@@ -23,6 +23,7 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 
 ## Ancillary pages
 - I can visit any ancillary page at home/[ancillary-page-title]
+- There is a privacy policy page
 
 ## Footer
 - Contains links to:
