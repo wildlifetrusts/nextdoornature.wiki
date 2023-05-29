@@ -21,4 +21,6 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 ## Footer
 - Contains links to:
   - a page about The Nextdoor Nature Hub project (`/about`)
+  - a page about The Privacy Policy
+
 - Contains logos for all the relevant collaborators
