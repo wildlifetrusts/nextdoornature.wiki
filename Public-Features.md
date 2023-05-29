@@ -8,3 +8,8 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - Search results are based on the language I have selected
 - If I change language, the search is re-run
 - Search results are ordered based on how close of a match they are
+
+
+## Footer
+- Contains links to:
+  - a page about The Nextdoor Nature Hub project (`/about`)
