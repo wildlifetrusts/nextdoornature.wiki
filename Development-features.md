@@ -14,4 +14,5 @@ Documentation of **Development** features (as intended) of The Nextdoor Nature H
 * Non-elm files are linted automatically by prettier with a pre-commit hook
 * There are tests to assert markdown is being parsed correctly
 * Only one canonical `<h1>` per page
-* '/guides' is a resource with index and nested show routes
+* `/guides` is a resource with index and nested show routes
+* "resources" renamed to "guides" in page copy
