@@ -17,3 +17,4 @@ Documentation of **Development** features (as intended) of The Nextdoor Nature H
 * `/guides` is a resource with index and nested show routes
 * "resources" renamed to "guides" in page copy
 * `/stories/:slug` URL is used for reading stories
+* "case studies" are now "stories" in page copy
