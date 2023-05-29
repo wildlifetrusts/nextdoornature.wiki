@@ -18,6 +18,7 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - Search results are based on the language I have selected
 - If I change language, the search is re-run
 - Search results are ordered based on how close of a match they are
+- I can see teasers for actions listed in the guides page
 
 ## Ancillary pages
 - I can visit any ancillary page at home/[ancillary-page-title]
