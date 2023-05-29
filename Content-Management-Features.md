@@ -4,3 +4,4 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
 * Anyone with write access to this codebase can:
   * edit and add content using DeCap CMS at https://team-wilder-content.netlify.app/admin/
   * can provide Welsh translations
+* Guides can optionally contain related stories or other guides
