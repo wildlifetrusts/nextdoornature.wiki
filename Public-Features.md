@@ -17,6 +17,12 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
   - Teasers for linked stories contain an image and a descriptive link to the story
 
 ## Story
+- I can see a single story
+- A story has a title
+- A story has a location (a Where section)
+- A story has an author (a Who section)
+- A story can have images
+- A story has a description
 
 ## Search (Guides)
 - I can search for a guide using free text search (including action guides hosted elsewhere)
