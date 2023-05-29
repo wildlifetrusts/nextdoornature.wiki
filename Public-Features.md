@@ -7,6 +7,8 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - I can see a list of 4 "featured" guides with an image and a title
 
 ## Guide
+- I can see a list of links to guides related to this guide
+- I can see a list of links to stories related to this guide
 
 ## Story
 
