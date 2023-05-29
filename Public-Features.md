@@ -2,6 +2,7 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 
 ## Language
 - I can view content in Welsh or English
+- I can view UI text in Welsh or English
 
 ## Homepage
 - I can see a list of 4 "featured" guides with an image and a title
@@ -17,6 +18,9 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - Search results are based on the language I have selected
 - If I change language, the search is re-run
 - Search results are ordered based on how close of a match they are
+
+## Ancillary pages
+- I can visit any ancillary page at home/[ancillary-page-title]
 
 ## Footer
 - Contains links to:
