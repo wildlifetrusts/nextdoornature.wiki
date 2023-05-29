@@ -40,3 +40,4 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 ## Presentation
 - Use of correct fonts (Adelle and Rubik)
 - Use of correct brand colours on header, footer and content
+- Use of correct words for brand text (Nextdoor Nature)
