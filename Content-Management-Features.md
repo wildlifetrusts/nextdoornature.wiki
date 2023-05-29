@@ -12,4 +12,15 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
 * Guides **can optionally** contain:
   * related stories
   * related guides
+
+* Stories **must** contain:
+  * A title
+  * A subject ("Who" field)
+  * A location
+  * A summary
+  * Content
+
+* Stories **can optionally** contain:
+  * Images
+  * A postcode (for internal use)
  
