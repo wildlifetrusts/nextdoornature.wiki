@@ -9,4 +9,7 @@ Documentation of **Development** features (as intended) of The Nextdoor Nature H
 * There are automated tests (currently they do not run on release)
 * When a Pull Request is generated, the site is deployed to a preview url
 * When a Pull Request is merged to `main`, the site is deployed to [current production url](https://team-wilder-proto.pages.dev/)
+* There are templates for using to create `bug`, `feature`, and `task` issues
+* There is a template for using to create a pull request
+
 
