@@ -5,7 +5,10 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
   * edit and add content using DeCap CMS at https://team-wilder-content.netlify.app/admin/
   * can provide Welsh translations
 * Guides **must** contain:
-  * 
+  * A title
+  * A summary
+  * Content
+
 * Guides **can optionally** contain:
   * related stories
   * related guides
