@@ -8,7 +8,10 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - I can see a list of 4 "featured" guides with an image and a title
 
 ## Guide
+- I can see a single Guide
+- A guide has a title and a summary
 - I can see an image at the top of the guide with an optional credit for the photo
+- I can see a video if it is included in the guide
 - I can see a list of links to guides related to this guide
 - I can see a list of links to stories related to this guide
 
@@ -20,6 +23,8 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - If I change language, the search is re-run
 - Search results are ordered based on how close of a match they are
 - I can see teasers for actions listed in the guides page
+- I can see teasers for guides listed in the guides page
+- Teasers contain an image, a title that links to the guide, and a summary
 
 ## Ancillary pages
 - I can visit any ancillary page at home/[ancillary-page-title]
