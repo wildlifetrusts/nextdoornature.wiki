@@ -30,4 +30,6 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
   - a page about The Privacy Policy
 
 - Contains logos for all the relevant collaborators
+
+## Presentation
 - Use of correct fonts (Adelle and Rubik)
