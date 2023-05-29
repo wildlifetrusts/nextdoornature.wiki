@@ -16,3 +16,4 @@ Documentation of **Development** features (as intended) of The Nextdoor Nature H
 * Only one canonical `<h1>` per page
 * `/guides` is a resource with index and nested show routes
 * "resources" renamed to "guides" in page copy
+* `/stories/:slug` URL is used for reading stories
