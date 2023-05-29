@@ -11,5 +11,6 @@ Documentation of **Development** features (as intended) of The Nextdoor Nature H
 * When a Pull Request is merged to `main`, the site is deployed to [current production url](https://team-wilder-proto.pages.dev/)
 * There are templates for using to create `bug`, `feature`, and `task` issues
 * There is a template for using to create a pull request
+* Non-elm files are linted automatically by prettier with a pre-commit hook
 
 
