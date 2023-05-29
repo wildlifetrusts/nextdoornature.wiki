@@ -10,6 +10,7 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
   * Content
 
 * Guides **can optionally** contain:
+  * an image with an optional photo credit
   * related stories
   * related guides
 
@@ -21,6 +22,6 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
   * Content
 
 * Stories **can optionally** contain:
-  * Images
+  * Images with optional photo credit and caption
   * A postcode (for internal use)
  
