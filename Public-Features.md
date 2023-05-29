@@ -14,6 +14,7 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - I can see a video if it is included in the guide
 - I can see a list of links to guides related to this guide
 - I can see a list of links to stories related to this guide
+  - Teasers for linked stories contain an image and a descriptive link to the story
 
 ## Story
 
