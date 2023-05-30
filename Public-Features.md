@@ -44,6 +44,10 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
   - a page about The Privacy Policy
 - Contains logos for all the relevant collaborators
 
+## Cookie Banner
+- Sticks to the bottom of the screen and is always visible, wherever you are on the page/ site
+- Once permissions are set it reduces in size to a single button
+
 ## Header
 - Contains a title logo, a language toggle and a link to search the guides
 
