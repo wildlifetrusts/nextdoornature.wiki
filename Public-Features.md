@@ -5,6 +5,7 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - I can view UI text in Welsh or English
 
 ## Homepage
+- The h1 title on the homepage is the logo in the header, on every other page it is the title
 - I can see a list of 4 "featured" guides with an image and a title
 
 ## Guide
