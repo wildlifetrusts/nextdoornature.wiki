@@ -51,3 +51,4 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - Use of correct fonts (Adelle and Rubik)
 - Use of correct brand colours on header, footer and content
 - Use of correct words for brand text (Nextdoor Nature)
+- Responsive layout design to change the positioning of elements as the screen resizes, and to preserve the look and feel of the website down to 320px.
