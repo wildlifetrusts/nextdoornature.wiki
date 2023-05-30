@@ -56,3 +56,4 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
 - Use of correct brand colours on header, footer and content
 - Use of correct words for brand text (Nextdoor Nature)
 - Responsive layout design to change the positioning of elements as the screen resizes, and to preserve the look and feel of the website down to screens that are 320px wide.
+- Images have three rounded corners, as per design
