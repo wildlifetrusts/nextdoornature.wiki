@@ -18,8 +18,8 @@ All types of content have the option to add both English and Welsh.
 
 ## Publishing new and edited content
 
-save
-draft
-review
-ready
-publish
+- save
+- draft
+- review
+- ready
+- publish
