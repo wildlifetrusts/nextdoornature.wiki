@@ -15,3 +15,11 @@ There are 3 main types of content
 - Stories: these are about peoples experiences work to help nature. They are similar to guides in that you can add and edit them but they have less types of input.
 
 All types of content have the option to add both English and Welsh.
+
+## Publishing new and edited content
+
+save
+draft
+review
+ready
+publish
