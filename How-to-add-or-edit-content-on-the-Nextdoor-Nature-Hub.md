@@ -23,3 +23,8 @@ All types of content have the option to add both English and Welsh.
 - review
 - ready
 - publish
+
+## Previewing content on branches
+
+- access to repo
+- how to check branch preview
