@@ -13,6 +13,7 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
   * an image with an optional photo credit
   * related stories
   * related guides
+  * a category tag which can be 'Community Groups - Admin and Information', 'Media, Publicity and Events', 'Working with People' or 'Working with the Authorities'
 
 * Stories **must** contain:
   * A title
