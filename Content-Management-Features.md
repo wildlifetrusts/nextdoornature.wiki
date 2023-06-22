@@ -39,10 +39,10 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
   * A location ("Where" field)
   * Content
   * A descriptive sentence to use for the call for story block
+  * a summary
 
 * Stories **can optionally** contain:
   * Images with optional photo credit and caption
   * A postcode (for internal use)
-  * a summary
   * a pull quote
  
