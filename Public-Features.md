@@ -48,6 +48,20 @@ Documentation of Public features (as intended) of The Nextdoor Nature Hub.
   - Search results are ordered based on how close of a match they are
   - Search results contain results similar to words typed in so that typos may still return results, as well as exact character match results
 
+## Share your story page
+- There is descriptive text to explain the purpose of the page
+- There are images
+- There is a form I can fill in to submit my story
+- The form contains required fields for:
+  - story location (where are you)
+  - story author (who are ypou)
+  - content (what did you do)
+  - Images
+  - email address
+- The form contains optional fields for:
+  - telephone number 
+- On submitting the form, formstack forwards my data as an email to `nextdoornature@wildlifetrusts.org`
+
 ## Ancillary pages
 - I can visit any ancillary page at home/[ancillary-page-title]
 - There is a privacy policy page
