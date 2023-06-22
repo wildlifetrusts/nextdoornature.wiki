@@ -9,7 +9,12 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
 * Guides **must** contain:
   * A title
   * A summary
-  * A category (one of `Community Groups - Admin and Information`/`Media, Publicity and Events`/`Working with People`/`Working with the Authorities`
+  * A category
+    * a category is one of 
+      * `Community Groups - Admin and Information`
+      * `Media, Publicity and Events`
+      * `Working with People`
+      * `Working with the Authorities`
   * Content
   * A descriptive sentence to use for the call for story block
 
