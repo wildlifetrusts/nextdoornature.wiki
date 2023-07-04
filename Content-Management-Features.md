@@ -8,7 +8,7 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
 
 * Guides **must** contain:
   * A title
-  * A summary
+  * A summary (between 50 & 480 characters)
   * A category
     * a category is one of 
       * `Community Groups - Admin and Information`
@@ -26,7 +26,7 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
       * an image
   * a video
     * a video **can optionally** contain
-      * a video id
+      * a video id (11 characters)
       * a description
       * a title
   * related stories
@@ -39,7 +39,7 @@ Documentation of Content Management features (as intended) of The Nextdoor Natur
   * A location ("Where" field)
   * Content
   * A descriptive sentence to use for the call for story block
-  * a summary
+  * a summary (between 50 & 160 characters)
 
 * Stories **can optionally** contain:
   * Images with optional photo credit and caption
